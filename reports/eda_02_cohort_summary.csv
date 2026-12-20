@@ -1,0 +1,11 @@
+cohort,partition,products,mean_units_12w,median_units_12w,mean_demand_12w,pct_stocked_out
+2010-Fall,train,586,113.4,98.0,128.5,39.6
+2011-Summer,train,4187,255.4,215.0,302.0,41.4
+2011-Fall,train,8057,125.8,102.0,141.7,37.8
+2012-Summer,train,10110,226.1,169.0,263.0,39.1
+2012-Fall,val,651,138.8,110.0,153.2,33.6
+2012-Winter,val,852,107.4,93.0,119.3,33.9
+2015-Winter,test,831,125.3,101.0,140.7,39.0
+2016-Summer,test,1232,169.7,115.5,193.7,38.7
+2017-Summer,test,356,126.9,89.0,146.8,44.4
+2018-Winter,test,302,113.6,92.5,128.7,36.8

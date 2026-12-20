@@ -1,0 +1,28 @@
+# Offline smoke/demo: fully procedural catalogue + images, tiny embedding backend. No network.
+seed: 7
+run_name: smoke
+paths: {raw: data/raw, interim: data/interim_smoke, cache: cache_smoke, reports: reports_smoke}
+catalog:
+  source: procedural
+  n_products: 900
+  min_cohort_size: 20
+horizon_weeks: 12
+simulation:
+  n_stores: 3
+  launch_spread_days: 14
+  window_start: {Spring: "03-01", Summer: "06-01", Fall: "09-15", Winter: "12-01"}
+  stock_multiplier: 1.6
+  idiosyncratic_sigma: 0.45
+split:
+  train: ["2010-Fall", "2011-Summer", "2011-Fall", "2012-Summer"]
+  val:   ["2012-Fall", "2012-Winter"]
+  test:  ["2015-Winter", "2016-Summer"]
+embedding:
+  backend: tiny
+  batch_size: 128
+  pca_dims: 8
+neighbors: {k: 8}
+tuning: {n_trials: 3}
+interval: {nominal: 0.80}
+mlp: {epochs: 15, patience: 4}
+mlflow: {tracking_uri: "sqlite:///mlflow_smoke.db", experiment: fashion-cold-start-smoke}

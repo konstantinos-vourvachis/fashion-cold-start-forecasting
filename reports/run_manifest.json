@@ -1,0 +1,146 @@
+{
+  "git_sha_at_run": "unavailable",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "lightgbm": "4.7.0",
+    "torch": "2.16.0",
+    "transformers": "5.27.1",
+    "sentence-transformers": "6.3.0",
+    "duckdb": "2.0.1",
+    "mlflow": "3.18.2",
+    "shap": "0.54.1"
+  },
+  "seed": 42,
+  "config_file": "configs/full.yaml",
+  "config": {
+    "seed": 42,
+    "run_name": "full",
+    "paths": {
+      "raw": "data/raw",
+      "interim": "data/interim",
+      "cache": "cache",
+      "reports": "reports"
+    },
+    "catalog": {
+      "source": "hf",
+      "repo_id": "ashraq/fashion-product-images-small",
+      "revision": "3859c76db2f6f3d3b9a3863345e3ccdbff75879d",
+      "master_categories": [
+        "Apparel",
+        "Footwear"
+      ],
+      "min_cohort_size": 300
+    },
+    "horizon_weeks": 12,
+    "simulation": {
+      "n_stores": 6,
+      "launch_spread_days": 14,
+      "window_start": {
+        "Spring": "03-01",
+        "Summer": "06-01",
+        "Fall": "09-15",
+        "Winter": "12-01"
+      },
+      "stock_multiplier": 1.6,
+      "idiosyncratic_sigma": 0.45
+    },
+    "split": {
+      "train": [
+        "2010-Fall",
+        "2011-Summer",
+        "2011-Fall",
+        "2012-Summer"
+      ],
+      "val": [
+        "2012-Fall",
+        "2012-Winter"
+      ],
+      "test": [
+        "2015-Winter",
+        "2016-Summer",
+        "2017-Summer",
+        "2018-Winter"
+      ]
+    },
+    "embedding": {
+      "backend": "clip",
+      "clip_model": "openai/clip-vit-base-patch32",
+      "clip_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "text_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "text_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "batch_size": 128,
+      "pca_dims": 32
+    },
+    "neighbors": {
+      "k": 10,
+      "k_grid": [
+        10,
+        25,
+        50,
+        100
+      ]
+    },
+    "tuning": {
+      "n_trials": 12
+    },
+    "interval": {
+      "nominal": 0.8
+    },
+    "mlp": {
+      "epochs": 60,
+      "patience": 8
+    },
+    "mlflow": {
+      "tracking_uri": "sqlite:///mlflow.db",
+      "experiment": "fashion-cold-start"
+    }
+  },
+  "embedding": {
+    "backend": "clip",
+    "image_model": "openai/clip-vit-base-patch32",
+    "image_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "text_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "text_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "n": 29077,
+    "image_dim": 512,
+    "text_dim": 384,
+    "seconds": 1341.5
+  },
+  "catalogue_source": {
+    "source": "hf",
+    "repo_id": "ashraq/fashion-product-images-small",
+    "revision": "3859c76db2f6f3d3b9a3863345e3ccdbff75879d",
+    "master_categories": [
+      "Apparel",
+      "Footwear"
+    ],
+    "min_cohort_size": 300
+  },
+  "n_raw_catalog_rows": 44072,
+  "n_modelled": 27164,
+  "runtime_seconds": 697.9,
+  "sales_are_simulated": true,
+  "outputs": [
+    "app_artifacts",
+    "eda_01_dimensions.csv",
+    "eda_02_cohort_summary.csv",
+    "eda_03_zero_and_censoring.csv",
+    "eda_04_store_variability.csv",
+    "eda_05_colour_material.csv",
+    "eda_06_lifecycle.csv",
+    "embedding_ablation.csv",
+    "figures",
+    "forecast_predictions.csv",
+    "metrics.json",
+    "model_comparison.csv",
+    "performance_by_category.csv",
+    "performance_by_horizon.csv",
+    "performance_by_popularity.csv",
+    "tuning_trials_lgbm_multimodal.csv",
+    "worst_products.csv"
+  ]
+}

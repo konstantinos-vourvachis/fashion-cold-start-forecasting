@@ -1,0 +1,41 @@
+product_id,gender,master_category,sub_category,article_type,base_colour,season,year,usage,name
+0,Women,Footwear,Synthetic,Sandals,Pink,Winter,2015.0,Casual,Demo Pink sandals 0
+1,Men,Apparel,Synthetic,Tshirts,Navy Blue,Winter,2015.0,Sports,Demo Navy Blue striped tshirts 1
+2,Men,Apparel,Synthetic,Tshirts,Blue,Summer,2012.0,Casual,Demo Blue striped tshirts 2
+3,Women,Footwear,Synthetic,Casual Shoes,Navy Blue,Summer,2012.0,Formal,Demo Navy Blue casual shoes 3
+4,Men,Apparel,Synthetic,Dresses,Yellow,Winter,2012.0,Sports,Demo Yellow dresses 4
+5,Men,Apparel,Synthetic,Jeans,White,Summer,2011.0,Casual,Demo White jeans 5
+6,Women,Apparel,Synthetic,Jeans,Black,Summer,2012.0,Sports,Demo Black jeans 6
+7,Men,Footwear,Synthetic,Casual Shoes,Pink,Summer,2012.0,Casual,Demo Pink casual shoes 7
+8,Women,Footwear,Synthetic,Sandals,Black,Summer,2011.0,Casual,Demo Black sandals 8
+9,Women,Footwear,Synthetic,Casual Shoes,Navy Blue,Fall,2010.0,Casual,Demo Navy Blue casual shoes 9
+10,Women,Apparel,Synthetic,Dresses,Navy Blue,Winter,2015.0,Sports,Demo Navy Blue dresses 10
+11,Men,Footwear,Synthetic,Casual Shoes,Pink,Winter,2012.0,Formal,Demo Pink striped casual shoes 11
+12,Women,Footwear,Synthetic,Casual Shoes,Green,Winter,2015.0,Formal,Demo Green casual shoes 12
+13,Men,Apparel,Synthetic,Tshirts,Black,Fall,2011.0,Casual,Demo Black striped tshirts 13
+14,Men,Apparel,Synthetic,Jeans,Blue,Fall,2011.0,Formal,Demo Blue jeans 14
+15,Women,Apparel,Synthetic,Jeans,Green,Fall,2012.0,Casual,Demo Green jeans 15
+16,Women,Apparel,Synthetic,Dresses,Red,Fall,2011.0,Casual,Demo Red dresses 16
+17,Men,Apparel,Synthetic,Jeans,Yellow,Fall,2011.0,Casual,Demo Yellow jeans 17
+18,Women,Apparel,Synthetic,Jeans,Blue,Fall,2012.0,Sports,Demo Blue striped jeans 18
+19,Men,Apparel,Synthetic,Jeans,Yellow,Summer,2016.0,Casual,Demo Yellow jeans 19
+20,Men,Apparel,Synthetic,Dresses,White,Summer,2016.0,Casual,Demo White dresses 20
+21,Men,Apparel,Synthetic,Jeans,Yellow,Fall,2012.0,Formal,Demo Yellow jeans 21
+22,Women,Footwear,Synthetic,Sandals,Red,Fall,2011.0,Sports,Demo Red striped sandals 22
+23,Men,Apparel,Synthetic,Dresses,Red,Summer,2012.0,Sports,Demo Red striped dresses 23
+24,Women,Apparel,Synthetic,Tshirts,Black,Fall,2011.0,Casual,Demo Black striped tshirts 24
+25,Men,Apparel,Synthetic,Jeans,Yellow,Fall,2012.0,Formal,Demo Yellow jeans 25
+26,Men,Apparel,Synthetic,Jeans,Blue,Fall,2011.0,Sports,Demo Blue jeans 26
+27,Women,Footwear,Synthetic,Sandals,Navy Blue,Summer,2012.0,Sports,Demo Navy Blue sandals 27
+28,Women,Footwear,Synthetic,Sandals,White,Summer,2016.0,Sports,Demo White striped sandals 28
+29,Women,Footwear,Synthetic,Casual Shoes,Blue,Summer,2011.0,Sports,Demo Blue casual shoes 29
+30,Women,Footwear,Synthetic,Sandals,Black,Fall,2012.0,Formal,Demo Black sandals 30
+31,Women,Apparel,Synthetic,Tshirts,Pink,Fall,2011.0,Formal,Demo Pink striped tshirts 31
+32,Women,Apparel,Synthetic,Tshirts,White,Fall,2011.0,Formal,Demo White tshirts 32
+33,Men,Footwear,Synthetic,Sandals,Navy Blue,Fall,2011.0,Formal,Demo Navy Blue sandals 33
+34,Women,Apparel,Synthetic,Shirts,Yellow,Summer,2012.0,Sports,Demo Yellow shirts 34
+35,Women,Footwear,Synthetic,Casual Shoes,Pink,Summer,2012.0,Sports,Demo Pink casual shoes 35
+36,Men,Apparel,Synthetic,Jeans,Red,Summer,2016.0,Formal,Demo Red striped jeans 36
+37,Women,Apparel,Synthetic,Tshirts,Green,Summer,2016.0,Sports,Demo Green striped tshirts 37
+38,Women,Footwear,Synthetic,Casual Shoes,Pink,Fall,2012.0,Sports,Demo Pink casual shoes 38
+39,Men,Apparel,Synthetic,Shirts,Navy Blue,Fall,2011.0,Casual,Demo Navy Blue striped shirts 39
